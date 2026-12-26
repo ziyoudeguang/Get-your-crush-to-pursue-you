@@ -17,7 +17,7 @@
 
 **查看线上网站**
 
-[心动研究所 · Get Your Crush to Pursue You](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you) · [备用研究所](https://crush.ziyoudeguang.cn/)
+[心动研究所 · Get Your Crush to Pursue You]([https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you](https://ziyoudeguang.github.io/Get-your-crush-to-pursue-you/)) · [备用研究所](https://crush.ziyoudeguang.cn/)
 
 </div>
 
