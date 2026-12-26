@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💌 Get Your Crush to Pursue You
+# 💌 让你的Crush倒追你
 
 ### 如何让你的 Crush 倒追你？
 
