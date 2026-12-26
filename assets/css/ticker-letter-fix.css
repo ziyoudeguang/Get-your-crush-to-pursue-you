@@ -1,0 +1,107 @@
+/* Seamless ticker: the companion script creates enough identical groups
+   to cover the viewport before the animation starts. */
+.ticker {
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ticker-track {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0;
+  width: max-content;
+  min-width: max-content;
+  white-space: nowrap;
+  will-change: transform;
+  animation: ticker-seamless var(--ticker-duration, 28s) linear infinite;
+}
+
+.ticker-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 38px;
+  padding-right: 38px;
+  white-space: nowrap;
+  color: #b58a9d;
+  font-size: 11px;
+  letter-spacing: .17em;
+}
+
+.ticker-group b {
+  flex: 0 0 auto;
+  color: #d28aa6;
+  font-size: 13px;
+}
+
+@keyframes ticker-seamless {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(var(--ticker-shift, -600px), 0, 0); }
+}
+
+.ticker:hover .ticker-track,
+.ticker:focus-within .ticker-track {
+  animation-play-state: paused;
+}
+
+/* Make the actual note and the copy control easier to read. */
+.paper-message {
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.paper-message-en {
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.copy-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: rgba(248, 233, 239, .78);
+  color: #a94f75;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.35;
+  white-space: nowrap;
+  transition: background .2s, color .2s, transform .2s;
+}
+
+.copy-button:hover {
+  color: #873b5d;
+  background: #f7e4eb;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 650px) {
+  .ticker-group {
+    gap: 23px;
+    padding-right: 23px;
+    font-size: 11px;
+  }
+
+  .paper-message {
+    font-size: 16px;
+  }
+
+  .paper-message-en {
+    font-size: 12px;
+  }
+
+  .copy-button {
+    font-size: 14px;
+    padding: 7px 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none !important;
+    transform: none !important;
+  }
+}
