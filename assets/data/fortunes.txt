@@ -1,0 +1,196 @@
+# 心动签扩展库。一行一条：中文上句/中文下句 | English | 签名
+# 以 # 开头的行和格式不对的行会被忽略。
+风会把好消息带来，/你只管先出门走走。|Good news travels on the breeze. Step outside.|出门有惊喜
+问一句“吃饭了吗”，/平常话里也有惦记。|A simple "Have you eaten?" can say you care.|家常的惦记
+认真听对方说完，/是很动人的温柔。|Listening all the way through is a lovely kindness.|好好倾听
+分享一首喜欢的歌，/让旋律替你开个头。|Share a song you love and let it start the talk.|耳机分你一半
+看到好看的晚霞，/就大方地分享给 TA 吧。|Seen a pretty sunset? Share it.|晚霞限定
+心跳快一点没关系，/说慢一点就好。|A racing heart is fine. Just speak slowly.|深呼吸
+一句具体的夸奖，/胜过十句客套话。|One specific compliment beats ten polite ones.|夸到心里
+记得对方随口说的事，/是悄悄的在意。|Remembering small things is quiet care.|放在心上
+想见面就直接问，/记得给对方选择。|Want to meet? Ask, and leave room for any answer.|大方邀约
+聊天不必句句精彩，/舒服就很好。|Not every line must sparkle. Easy is good.|松弛感
+好奇 TA 喜欢什么，/就温和地问一问。|Curious what they like? Gently ask.|好奇心
+尊重一句“不方便”，/是成熟的温柔。|Honoring a "not now" is gentle and grown-up.|懂得分寸
+说一声“谢谢你”，/关系会暖一点点。|A small thank-you warms things up.|暖一点
+别猜太多，/温和地问比较省心。|Guess less. Asking kindly is easier.|少内耗
+分享一个小趣事，/快乐会变成两份。|Share a funny moment and double the joy.|快乐加倍
+真心不需要华丽，/清楚就很好。|Sincerity needs no flourish, only clarity.|直白的心
+你对着屏幕傻笑的样子，/已经被室友发现了。|Your roommate saw you grinning at your phone.|嘴硬现场
+打了三百字又删掉，/最后发了个“哈哈”。|Typed 300 words, deleted them, sent "haha".|嘴硬现场
+TA 的一个“嗯”，/不用分析两小时。|A one-word reply needs no two-hour analysis.|嘴硬现场
+偶遇演练了八遍，/见面只说了个“嗨”。|Rehearsed eight times, said only "hi".|嘴硬现场
+今日运势：/点赞手滑概率偏高。|Forecast: high risk of an accidental like.|嘴硬现场
+别盯着“正在输入”了，/眼睛会酸。|Stop watching "typing…". Rest your eyes.|嘴硬现场
+你的嘴角，/比你诚实多了。|Your smile is more honest than you are.|嘴硬现场
+穿帅一点出门，/结果全程下雨。|Dressed to impress; it rained all day.|嘴硬现场
+TA 问你在干嘛，/别答“在等你消息”。|If asked what you're up to, don't say "waiting for you".|嘴硬现场
+备注改了又改，/手机都记住了。|You've renamed that contact again.|嘴硬现场
+宜：/把自拍先放一晚再发。|Do: sleep on that selfie before posting.|嘴硬现场
+忌：/用“在吗”开场后消失。|Avoid: "you there?" then vanishing.|嘴硬现场
+脑内恋爱第三季了，/现实还在试播。|Season three in your head, still a pilot in real life.|嘴硬现场
+想装作不经意路过，/第三趟就太经意了。|Passing by "by chance" a third time is a bit much.|嘴硬现场
+表情包库存充足，/今天可以出战。|Sticker stash is full. Ready for battle.|嘴硬现场
+TA 说改天，/你可以问问是哪天。|"Some other day"? Ask which one.|嘴硬现场
+紧张到同手同脚，/也算一种记忆点。|Walking same arm, same leg is memorable.|嘴硬现场
+宇宙已收到心愿，/正在排队处理中。|Wish received. You are in the queue.|嘴硬现场
+一句轻轻的早安，/也能让今天亮一点。|A soft good morning can brighten a day.|早安心意
+喜欢藏不住的时候，/就让它温柔地露一角。|When it shows, let it show gently.|露一点点
+想聊天的话，/从今天的天气说起也很好。|The weather is a fine place to start.|开场白
+靠近不用很快，/一步一步刚刚好。|Closeness need not be quick.|一步一步
+TA 说的小事，/也值得你认真回应。|Their small stories deserve a real reply.|认真回应
+如果恰好同路，/就慢一点走吧。|If you share the way, walk a little slower.|恰好同路
+心意不必说满，/留一点给下次见面。|Save a little for next time.|来日方长
+今天适合问候，/不适合胡思乱想。|A day for hello, not for overthinking.|少想多聊
+你记得的小细节，/会让 TA 感到温暖。|The details you remember feel warm.|细节动人
+期待见面的心情，/本身就很可爱。|Looking forward to meeting is sweet in itself.|小小期待
+话到嘴边有点慌，/慢慢说也没关系。|Nervous words can come slowly.|慢慢说
+把有趣的事留着，/见面时讲给 TA 听。|Save a funny story to tell in person.|攒点故事
+不用刻意找话题，/分享眼前就很好。|Just share what is in front of you.|随手分享
+一个真诚的笑容，/常常比开场白有用。|A true smile often beats an opening line.|相视一笑
+想约 TA 的话，/选个彼此都轻松的地方。|Pick a place where you both feel at ease.|轻松见面
+喜欢是悄悄留意，/也是大方问好。|Liking is noticing, and also saying hi.|大方一点
+等待的时候别着急，/好故事常常慢热。|Good stories often warm up slowly.|好事慢热
+今天的月色不错，/适合想起一个人。|A nice moon for thinking of someone.|月色温柔
+说不出口的话，/可以先写下来。|Write first what you cannot yet say.|纸短情长
+TA 开心的时候，/你也可以一起庆祝。|When they are happy, celebrate along.|同喜同乐
+TA 有点低落时，/安静陪一会儿也很好。|Quiet company helps on low days.|安静陪伴
+下次见面之前，/先想一个想问的问题。|Bring one question to your next meeting.|下次见面
+默契不是天生的，/是一次次聊出来的。|Rapport grows one chat at a time.|默契养成
+不必假装偶然，/坦率也很动人。|No need to stage a coincidence.|坦率可爱
+一杯热饮递过去，/心意就到了。|A warm drink can carry the message.|掌心温度
+把晚安说得轻一点，/把明天留给期待。|Say goodnight softly and look to tomorrow.|晚安签
+相处时能放松，/就是很好的信号。|Feeling at ease is a lovely sign.|自在相处
+问问 TA 的看法，/你会多懂一点。|Ask what they think and learn a little more.|多懂一点
+偶尔主动一次，/也给对方回应的空间。|Reach out, and leave room for a reply.|有来有往
+共同喜欢的东西，/是很好的小桥。|A shared favorite makes a little bridge.|小小默契
+不用表现得完美，/有点笨拙也可爱。|A little clumsy is still charming.|可爱笨拙
+今天如果遇见了，/记得笑着打招呼。|If you meet today, say hi with a smile.|遇见签
+喜欢可以慢慢来，/熟悉也是一种浪漫。|Getting familiar is romantic too.|慢慢熟悉
+答应过的小事做到，/心意就看得见。|Kept promises make care visible.|说到做到
+邀请要说得轻松，/让对方答得自在。|Ask lightly so the answer can be free.|自在邀请
+对方愿意分享时，/就温柔地接住。|When they share, receive it gently.|温柔接住
+一起笑过的瞬间，/会悄悄拉近距离。|Shared laughter quietly closes the gap.|笑在一起
+想念不用很响，/一句“最近好吗”就好。|A simple "How have you been?" is enough.|最近好吗
+故事还没写完，/今天可以添一小句。|The story is open. Add one small line.|未完待续
+给彼此一点时间，/心意会更清楚。|Time helps feelings come clear.|给点时间
+看见 TA 的努力，/就真心夸一句。|If you see their effort, say so.|看见你
+缘分需要一点偶然，/也需要一句你好。|Chance helps, and so does hello.|一句你好
+把好天气分享出去，/聊天就有了开头。|Share the good weather and the talk begins.|好天气
+TA 推荐的东西试一试，/回来聊聊感受。|Try what they suggest, then tell them.|有来有回
+见面时放下手机，/认真看看眼前人。|Put the phone away and be here.|专心见面
+喜欢是想多了解，/不是急着要答案。|Liking is wanting to know, not rushing answers.|慢慢了解
+一句“路上小心”，/藏着刚好的关心。|"Get home safe" holds just enough care.|路上小心
+遇到有趣的小店，/可以问 TA 想不想去。|Found a cute shop? Ask if they'd like to go.|小店邀约
+偶尔安静也没关系，/舒服的人不怕停顿。|A comfortable pause is fine.|安静片刻
+今天的话题，/就从 TA 喜欢的事开始。|Start with something they love.|投其所好
+心意像小种子，/耐心一点看它发芽。|A feeling is a seed. Give it patience.|悄悄发芽
+把赞美说给 TA 听，/别只放在心里。|Say the nice thing out loud.|说出欣赏
+约好的那一天，/期待也算礼物。|Waiting for the day you planned is a gift.|约定之前
+对方说想独处时，/温柔地留出空间。|If they want space, give it kindly.|留点空间
+一点默契加一点勇气，/故事就有了开头。|A little rapport and courage start a story.|故事开头
+看到适合 TA 的歌，/不妨轻轻推荐。|A song that suits them is worth sharing.|歌里心意
+不必每句都斟酌，/真诚自然会被听见。|Stop polishing every line. Sincerity carries.|自然就好
+下一次打招呼，/可以叫一声 TA 的名字。|Next time, greet them by name.|念你名字
+共同走过的一小段，/也值得好好记住。|Even a short walk together is worth keeping.|一段同路
+愿你们聊到忘了时间，/又记得早点回家。|May you lose track of time, then get home safe.|聊到忘时
+清晨的第一声问好，/可以很简单。|Keep the first hello simple.|早安问候
+早餐吃到好吃的，/顺口告诉 TA。|Mention a tasty breakfast.|早安问候
+出门看见蓝天，/拍一张给 TA。|Send them the blue sky.|早安问候
+问一句睡得好吗，/温柔刚刚开始。|Ask if they slept well.|早安问候
+降温了提醒一声，/不用说太多。|A word about the cold is enough.|早安问候
+新的一周开始了，/互相打个气吧。|Cheer each other into the week.|早安问候
+周五的早上，/适合聊聊周末。|Friday is for weekend talk.|早安问候
+醒来想起某个人，/是很轻的甜。|Waking to a thought of someone is sweet.|早安问候
+路上的花开了，/值得说给 TA 听。|Tell them the flowers are out.|早安问候
+今天先笑一笑，/再去问好。|Smile first, then say hi.|早安问候
+聊到喜欢的电影，/让话题慢慢展开。|Let film talk unfold.|聊天时刻
+TA 讲笑话时，/笑得真诚一点。|Laugh sincerely at their joke.|聊天时刻
+听不懂也没关系，/正好请 TA 讲讲。|Not following? Let them explain.|聊天时刻
+话题停下来时，/问问今天过得怎样。|Ask how their day went.|聊天时刻
+意见不一样，/也可以聊得开心。|Different views can still be fun.|聊天时刻
+长话不必一次说完，/下次接着聊。|Save the rest for next time.|聊天时刻
+TA 发来照片时，/认真看看细节。|Look closely at their photo.|聊天时刻
+用心的一句回复，/胜过很多表情。|One thoughtful reply beats many stickers.|聊天时刻
+聊起小时候，/彼此又近了一些。|Childhood stories bring you closer.|聊天时刻
+问到不想答的事，/笑笑换个话题。|If it's touchy, change the subject.|聊天时刻
+TA 说忙的时候，/回一句“先忙吧”。|Busy? Say "go ahead".|聊天时刻
+聊得正开心，/就别急着分析。|Enjoy the chat; skip the analysis.|聊天时刻
+分享今天的菜单，/平凡也有趣。|Even lunch is worth sharing.|聊天时刻
+听 TA 讲爱好，/眼睛会跟着发亮。|Their hobbies light you both up.|聊天时刻
+一句“然后呢”，/让 TA 愿意多说。|"And then?" keeps them talking.|聊天时刻
+约定的时间，/提前一点点到。|Arrive a little early.|见面之前
+出门前照照镜子，/舒服最重要。|Check the mirror; be comfortable.|见面之前
+想好一个小话题，/紧张时用得上。|Keep one topic handy.|见面之前
+挑地点问问 TA，/两个人都喜欢才好。|Choose the place together.|见面之前
+见面前的忐忑，/说明你很珍惜。|Nerves mean you care.|见面之前
+带上好心情，/就是很好的见面礼。|A good mood is a fine gift.|见面之前
+天气看一眼，/伞也许派得上用场。|Check the sky; bring an umbrella.|见面之前
+不用准备台词，/准备好倾听就行。|Skip the script; come to listen.|见面之前
+计划有变也别慌，/改天同样值得期待。|Plans change; another day is fine.|见面之前
+见面前夜早点睡，/眼睛会更有神。|Sleep early the night before.|见面之前
+并肩走路时，/靠里的位置留给 TA。|Offer the inner side of the path.|相处点滴
+点菜前问一句，/有没有不爱吃的。|Ask what they don't eat.|相处点滴
+TA 拎着重物时，/问问要不要帮忙。|Offer a hand with the bags.|相处点滴
+看见 TA 累了，/就早点说再见。|If they're tired, wrap up early.|相处点滴
+一起等车的几分钟，/也很珍贵。|Waiting for the bus together counts.|相处点滴
+记住 TA 的口味，/下次给个小惊喜。|Remember their taste for next time.|相处点滴
+过马路时放慢脚步，/一起看红绿灯。|Slow down and cross together.|相处点滴
+TA 认真做事时，/安静等一会儿。|Let them focus; wait a moment.|相处点滴
+拍照拍得好一点，/多按几次快门。|Take a few shots for a good one.|相处点滴
+道别时挥挥手，/让今天圆满收尾。|Wave goodbye and end the day well.|相处点滴
+迟到了就坦诚道歉，/不找花哨理由。|Late? Just apologize.|相处点滴
+一起淋一小段雨，/回家记得擦干。|Caught in rain? Dry off at home.|相处点滴
+TA 说起烦心事，/先听，再给建议。|Listen before advising.|相处点滴
+分着吃一份甜点，/快乐也分一半。|Share a dessert, halve the joy.|相处点滴
+合上伞的那一刻，/还想多聊几句。|Linger a little after the rain.|相处点滴
+视线刚好对上，/就笑一下吧。|Eyes met? Smile.|心动瞬间
+听见 TA 的名字，/嘴角偷偷上扬。|Their name lifts your smile.|心动瞬间
+手机亮起的瞬间，/期待也亮了。|The screen lights up, and so do you.|心动瞬间
+TA 记得你说过的话，/好好收下这份心意。|Treasure what they remembered.|心动瞬间
+人群里先看到 TA，/是小小的默契。|You spotted them first.|心动瞬间
+不经意的一句夸奖，/能开心一整天。|A small compliment lasts all day.|心动瞬间
+耳朵悄悄发热，/说明此刻很真。|Warm ears, honest moment.|心动瞬间
+同时开口说话，/让 TA 先讲。|Spoke at once? Let them go first.|心动瞬间
+收到一个晚安，/今夜格外温柔。|One goodnight softens the night.|心动瞬间
+想到下次见面，/脚步都轻快了。|The next meeting lightens your step.|心动瞬间
+靠近之前，/先看看对方舒不舒服。|Check they're comfortable first.|温柔分寸
+没有马上回复，/也许只是正在忙。|A late reply may just be a busy day.|温柔分寸
+想送小礼物，/心意轻一点更好。|Keep gifts light.|温柔分寸
+开玩笑要有度，/两个人都笑才算。|A joke works when both laugh.|温柔分寸
+TA 不想说的事，/就先不追问。|Don't press.|温柔分寸
+邀约一次就清楚，/答案由对方决定。|Ask once; the choice is theirs.|温柔分寸
+喜欢可以表达，/压力不必递过去。|Share feelings without pressure.|温柔分寸
+听到拒绝时，/好好说一声“没关系”。|Meet a no with "that's okay".|温柔分寸
+朋友圈看看就好，/想知道的当面聊。|Ask in person, not through old posts.|温柔分寸
+认真道一次歉，/误会就松动了。|A real apology loosens a knot.|温柔分寸
+春风吹过来时，/适合约一次散步。|Spring breeze, a good day to walk.|四季小记
+樱花开得正好，/问 TA 要不要去看。|Blossoms are out. Invite them.|四季小记
+夏天的冰淇淋，/两个口味换着尝。|Trade flavors on a summer day.|四季小记
+蝉声很响的午后，/说话靠近一点听。|Cicadas are loud; lean in to hear.|四季小记
+秋叶落下来，/捡一片好看的给 TA。|Pick them a pretty autumn leaf.|四季小记
+起风的傍晚，/一起早点回家。|A windy dusk; head home.|四季小记
+初雪的消息，/第一个想告诉谁。|Who hears about the first snow?|四季小记
+冬夜的热汤，/暖手也暖话题。|Hot soup warms the talk.|四季小记
+年末回头看看，/认识你很开心。|Year's end: glad we met.|四季小记
+新年第一句祝福，/认真写给 TA。|Write them a real New Year wish.|四季小记
+想了很久的问候，/现在就发吧。|Send that hello.|小小勇气
+举手打个招呼，/比想象中容易。|Waving is easier than you think.|小小勇气
+坐近一个座位，/先问这里有人吗。|Ask "Is this seat free?"|小小勇气
+不懂的题目，/正好一起研究。|Puzzle it out together.|小小勇气
+活动缺个搭档，/问问 TA 有没有空。|Need a partner? Ask them.|小小勇气
+夸一夸今天的穿搭，/点到为止就好。|Praise the outfit, briefly.|小小勇气
+把“下次一起”，/变成一个具体日子。|Turn "sometime" into a date.|小小勇气
+紧张就承认紧张，/对方会懂的。|Admit you're nervous.|小小勇气
+声音小一点没关系，/说清楚就很棒。|Quiet is fine; clear is great.|小小勇气
+先说一句谢谢你，/后面的话就顺了。|Start with thanks.|小小勇气
+今天聊到这里，/明天还有新鲜事。|More news tomorrow.|未完待续
+故事的下一页，/两个人一起翻。|Turn the next page together.|未完待续
+不知道结局也好，/过程已经有光。|The journey already glows.|未完待续
+留一个小约定，/下次就有理由见面。|A small promise sets up next time.|未完待续
+慢慢成为朋友，/也是很好的开始。|Friendship is a fine beginning.|未完待续
+熟悉起来以后，/沉默也很自然。|With time, silence feels easy.|未完待续
+把今天记下来，/以后回看会笑。|Note today; smile later.|未完待续
+心意正在路上，/不用催它。|No need to rush it.|未完待续
+愿下次聊天，/还是这么开心。|May the next chat be as happy.|未完待续
+来日方长，/先好好说声再见。|Plenty of days ahead. Bye for now.|未完待续
