@@ -15,7 +15,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/ziyoudeguang/Get-your-crush-to-pursue-you?style=for-the-badge&color=FF6B9A&label=STARS)](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ziyoudeguang/Get-your-crush-to-pursue-you?style=for-the-badge&color=F4A6C1&label=FORKS)](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you/network/members)
 
-[⭐ 点亮 Star](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you) · [查看仓库](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you)
+[心动研究所 · Get Your Crush to Pursue You](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you) · [备用研究所](https://crush.ziyoudeguang.cn/)
 
 </div>
 
