@@ -1,84 +1,65 @@
 <p align="right">
-  <a href="README.md">
-    <img src="https://img.shields.io/badge/🌐-简体中文-FF6B9A?style=for-the-badge" alt="切换到简体中文">
+  <a href="./README.md">
+    <img src="https://img.shields.io/badge/🌐_简体中文-FF6B9A?style=for-the-badge" alt="Switch to Chinese">
   </a>
 </p>
 
-<div align="center">
-
 # 💌 Get Your Crush to Chase You
 
-### Send a little hint to the universe. Let the story unfold.
+### Give your feelings a little hint; leave the rest to the universe.
 
-**Give this repository a Star, and hope your crush takes one step closer.**
+Star this repository, and may your Crush find their way a little closer.
 
-[![GitHub stars](https://img.shields.io/github/stars/ziyoudeguang/Get-your-crush-to-pursue-you?style=for-the-badge&color=FF6B9A&label=STARS)](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/ziyoudeguang/Get-your-crush-to-pursue-you?style=for-the-badge&color=F4A6C1&label=FORKS)](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you/network/members)
-
-[⭐ Leave a Star](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you) · [View repository](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you)
-
-</div>
+[⭐ Star this repository](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you) · [View repository](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you)
 
 ---
 
 ## 💗 What is this project?
 
-Have you ever liked someone but had no idea how to get noticed?
+Have you ever liked someone but had no idea how to get them to notice you?
 
-We turned that little wish into a playful GitHub project.
+We turned that little wish into a fun GitHub project.
 
-They say a tiny hint to the universe can make a story a little more interesting. So, start by leaving this repository a **Star** and let the universe keep your wish safe.
-
-Of course, this is just a lighthearted joke and a small romantic ritual. **A GitHub Star is not magic, and it cannot control how another person feels.** Meaningful connections grow through honesty, respect, and mutual interest.
+They say a tiny, universe-sized hint can open the door to new possibilities. So start by leaving this repository a Star, and let the universe keep your wish for a while.
 
 ## 🌷 How to join
 
-1. **Leave a Star:** Click the Star button on GitHub to support this little idea.
+1. **Leave a Star:** Click the Star button near the top of the repository to support this little romantic idea.
 2. **Make a wish:** Think of the person who makes your heart flutter.
 3. **Be yourself:** When the moment feels right, try saying hello or starting a natural conversation.
-4. **Let things unfold:** There is no need to force a reply. Respect each other's choices.
+4. **Let things happen naturally:** Do not demand a response, and always respect each other's choices.
 
-> May the person you like be just as curious about getting to know you.
+> May the person you like be just as curious to get to know you.
 
-## ✨ The spirit behind it
+## ✨ What this project stands for
 
-- 💌 **A little romance:** Turn the hope of being noticed into a tiny ritual worth sharing.
-- 🌙 **A little humor:** Play along with a GitHub Star and a crush-themed wish.
-- 🌱 **A little courage:** It is okay to express how you feel, without pressuring anyone.
-- 🤍 **A little respect:** A good connection should feel mutual, comfortable, and freely chosen.
+- 💌 **A little romance:** Turn the hope of being noticed by someone you like into a tiny ritual you can share.
+- 🌙 **A little humor:** Use a GitHub Star for a playful joke about having a crush.
+- 🌱 **A little courage:** Remember that it is okay to express affection, but nobody should ever be pressured.
+- 🤍 **A little respect:** A good relationship should be mutual, comfortable, and freely chosen.
 
 ## ⭐ Why leave a Star?
 
-A Star is GitHub's way of showing support. It helps other people discover this project and encourages the creator to keep improving it.
+A Star is GitHub's way of showing support. Your Star can help more people discover this small project and encourage its creator to keep improving it.
 
-Will your crush chase you because of it? The universe has not issued an official guarantee. 😉
-
-<div align="center">
+As for whether your Crush will chase you because of it—the universe has not issued any official guarantees. 😉
 
 ### 💞 Pass this little spark along
 
-[![Star this repository](https://img.shields.io/badge/Leave%20a%20Star-FF6B9A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you)
+## 🤝 Contributing
 
-</div>
+Have a more creative line, idea, or improvement to suggest? Feel free to open an [Issue](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you/issues), or Fork the repository and make your own version.
 
-## 🤝 Get involved
-
-Have a fun line, a fresh idea, or a suggestion? Open an [Issue](https://github.com/ziyoudeguang/Get-your-crush-to-pursue-you/issues), or fork the repository and make your own version.
-
-Please be kind. Do not share anyone's private information in Issues or contributions.
+Please be kind, and never publish another person's private information in an Issue or contribution.
 
 ## 🔒 Privacy
 
-This README does not ask you to enter your crush's name, contact details, or other personal information. Please do not publish your own or anyone else's private information in a public repository, Issue, or comment.
+This README will never ask you to provide your Crush's name, contact details, or other personal information. Please do not post your own or anyone else's private information in this public repository, its Issues, or its comments.
 
 ## 🫶 One last thing
 
-Liking someone can be wonderful, but another person's response does not define your worth.
+Liking someone can be a beautiful thing, but you do not need another person's response to prove your worth.
 
-May you find the courage to be sincere and the kindness to respect the answer. May every little crush find a comfortable path forward.
+May you find the courage to be sincere, and may you be treated with kindness. May every little spark of affection find an answer that feels right and free.
 
-<div align="center">
-
-**Made with ♡, a little courage, and a little stardust.**
-
-</div>
+Made with ♡, a little courage, and a little stardust.
